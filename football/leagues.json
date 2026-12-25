@@ -1,0 +1,79 @@
+[
+ {
+  "id": "premier-league",
+  "name": "Premier League / First Division",
+  "country": "England",
+  "fdCode": "E0",
+  "tier": 1
+ },
+ {
+  "id": "championship",
+  "name": "Championship",
+  "country": "England",
+  "fdCode": "E1",
+  "tier": 2
+ },
+ {
+  "id": "bundesliga",
+  "name": "Bundesliga",
+  "country": "Germany",
+  "fdCode": "D1",
+  "tier": 1
+ },
+ {
+  "id": "2-bundesliga",
+  "name": "2. Bundesliga",
+  "country": "Germany",
+  "fdCode": "D2",
+  "tier": 2
+ },
+ {
+  "id": "la-liga",
+  "name": "La Liga",
+  "country": "Spain",
+  "fdCode": "SP1",
+  "tier": 1
+ },
+ {
+  "id": "serie-a",
+  "name": "Serie A",
+  "country": "Italy",
+  "fdCode": "I1",
+  "tier": 1
+ },
+ {
+  "id": "serie-b",
+  "name": "Serie B",
+  "country": "Italy",
+  "fdCode": "I2",
+  "tier": 2
+ },
+ {
+  "id": "ligue-1",
+  "name": "Ligue 1",
+  "country": "France",
+  "fdCode": "F1",
+  "tier": 1
+ },
+ {
+  "id": "ligue-2",
+  "name": "Ligue 2",
+  "country": "France",
+  "fdCode": "F2",
+  "tier": 2
+ },
+ {
+  "id": "eredivisie",
+  "name": "Eredivisie",
+  "country": "Netherlands",
+  "fdCode": "N1",
+  "tier": 1
+ },
+ {
+  "id": "primeira-liga",
+  "name": "Primeira Liga",
+  "country": "Portugal",
+  "fdCode": "P1",
+  "tier": 1
+ }
+]
